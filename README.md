@@ -86,6 +86,17 @@ The experience was carefully choreographed to build tension through a series of 
 - Audio and text hints guide the player when they are stuck (lantern grab hint, cabinet hint, cross thumbstick hint, "come closer" whisper)
 - All hints are gaze based or time based and disappear once the player performs the correct action
 
+### Gameplay Screenshots
+
+*The cursed skull appears on the altar as the ritual begins*
+![Skull Ritual](./screenshots/gameplay_skull_ritual.jpg)
+
+*The stare contest: the skull glows red the longer the player gazes at it*
+![Stare Contest](./screenshots/gameplay_stare_contest.jpg)
+
+*The hanging girl materializes during the chaos phase*
+![Chaos Phase](./screenshots/gameplay_chaos_phase.jpg)
+
 ### Demo Video
 
 Watch the full gameplay walkthrough:
