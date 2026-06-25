@@ -13795,7 +13795,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 138352be7db8cfa419777ac649828c80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ESP32Connection
-  esp32IP: 192.168.50.173
+  esp32IP: 10.204.0.214
   simulationMode: 0
   simDistanceSpeed: 50
   simMaxDistance: 200
