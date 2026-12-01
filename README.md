@@ -103,7 +103,7 @@ Watch the full gameplay walkthrough:
 
 [Cursed Altar Demo Video](https://drive.google.com/file/d/1z6Abozns0sWABsA9U_M8JeqWN6rOY011/view?usp=drive_link)
 
-![Cursed Altar Screenshot](./screenshot.png)
+The cursed video that plays before the passthrough ending is not included in this repository.
 
 ## Installation
 
